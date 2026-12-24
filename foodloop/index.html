@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FoodLoop — a full-stack portfolio case study by Fathima Shafeeka, linking surplus food donors to receivers through verified pickup workflows.">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>FoodLoop · Fathima Shafeeka</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#main" class="brand" aria-label="FoodLoop case study home"><span class="brand-symbol" aria-hidden="true">↻</span> FoodLoop<span class="brand-sub"> Case study</span></a>
+      <nav aria-label="Case study navigation">
+        <a href="#experience">Experience</a>
+        <a href="#engineering">Engineering</a>
+        <a href="#verification">Verification</a>
+      </nav>
+      <a class="back-link" href="../index.html">Portfolio</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="eyebrow">Full-stack web application · December 2026</p>
+        <h1 id="hero-heading">Surplus food.<br><span>Shared with care.</span></h1>
+        <p class="lead">FoodLoop connects food donors with receivers through a responsive marketplace, quantity-aware reservations and verified handovers.</p>
+        <div class="byline"><span class="initials" aria-hidden="true">FS</span><div><strong>Fathima Shafeeka</strong><p>Product design & full-stack implementation</p></div></div>
+        <div class="hero-actions"><a class="primary" href="#experience">Explore the product <span aria-hidden="true">↓</span></a><a class="text-link" href="assets/01-public-home-1440.png">Landing page ↗</a><a class="text-link" href="https://github.com/FATHIMA-SHAFEEKA/foodloop" target="_blank" rel="noopener noreferrer">Source on GitHub ↗</a></div>
+      </div>
+      <div class="hero-visual">
+        <div class="desktop-frame">
+          <div class="window-bar" aria-hidden="true"><span></span><span></span><span></span><div class="window-label">FoodLoop / Donor workspace</div></div>
+          <a class="desktop-screen" href="assets/04-donor-dashboard-1440.png"><img src="assets/04-donor-dashboard-1440.png" alt="FoodLoop donor dashboard with inventory metrics, upcoming pickups and recent listings"></a>
+        </div>
+        <a class="phone-frame" href="assets/12-receiver-browse-390.png" aria-label="Open full mobile receiver discovery screenshot">
+          <div class="phone-screen"><img src="assets/12-receiver-browse-390.png" alt="Receiver food discovery on mobile"></div>
+        </a>
+        <p class="hero-caption">Desktop and mobile captures from the populated local demo</p>
+      </div>
+    </section>
+    <section class="proof-band" aria-label="Project verification highlights">
+      <div class="container proof-grid">
+        <div><strong>1,069</strong><span>Automated tests across suites</span></div>
+        <div><strong>2</strong><span>Database engines checked in CI</span></div>
+        <div><strong>36</strong><span>Populated responsive screen captures</span></div>
+        <div><strong>0</strong><span>Horizontal overflow findings at reviewed widths</span></div>
+      </div>
+    </section>
+    <section class="container section problem">
+      <div class="section-heading"><p class="eyebrow">The challenge</p><h2>Redistributing food should be straightforward and trustworthy.</h2></div>
+      <div class="problem-copy">
+        <p>Surplus food can be difficult to redistribute when donations are time-sensitive, quantities change, and pickup arrangements are unclear. FoodLoop was designed around these practical constraints.</p>
+        <p>The project's objective is to make surplus food easier to discover and reserve, while keeping inventory accurate and private pickup details protected.</p>
+        <dl class="facts"><div><dt>Product</dt><dd>Mobile-first responsive web platform</dd></div><div><dt>Role</dt><dd>UI/UX, application architecture, development & testing</dd></div><div><dt>Scope</dt><dd>Guest, donor and receiver journeys</dd></div></dl>
+      </div>
+    </section>
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-heading wide"><p class="eyebrow">Product experience</p><h2>One platform, two connected journeys.</h2><p>Purpose-built workspaces offer clear next actions without exposing information unnecessary to each role.</p></div>
+        <article class="feature">
+          <div class="feature-copy">
+            <p class="eyebrow">Donor experience</p><h3>Manage donations from publication to collection.</h3>
+            <p>Donors publish food listings, manage quantities and pickup deadlines, review associated reservations, and confirm handovers after verifying a pickup code.</p>
+            <ul class="check-list"><li>Inventory availability and active reservations</li><li>Food details, allergen information and images</li><li>Pickup verification and collection records</li></ul>
+            <a class="text-link" href="assets/07-donor-publish-1440.png">View food publication screen ↗</a>
+          </div>
+          <figure class="screen-card"><a href="assets/04-donor-dashboard-1440.png"><img src="assets/04-donor-dashboard-1440.png" loading="lazy" alt="Populated FoodLoop donor dashboard" class="screen-preview"></a><figcaption>Donor dashboard · desktop <a href="assets/04-donor-dashboard-1440.png">Full image ↗</a></figcaption></figure>
+        </article>
+        <article class="feature reverse">
+          <figure class="screen-card"><a href="assets/12-receiver-browse-1440.png"><img src="assets/12-receiver-browse-1440.png" loading="lazy" alt="Food discovery page with search, filters and available listings" class="screen-preview"></a><figcaption>Food discovery · desktop <a href="assets/12-receiver-browse-1440.png">Full image ↗</a></figcaption></figure>
+          <div class="feature-copy">
+            <p class="eyebrow">Receiver experience</p><h3>Find available food and reserve the right quantity.</h3>
+            <p>Receivers browse and filter eligible listings, review food and allergen information, reserve available portions and track their pickup status.</p>
+            <ul class="check-list"><li>Search, category, location and dietary filters</li><li>Partial quantity reservations with acknowledgement</li><li>Personal reservation history and collection receipts</li></ul>
+            <a class="text-link" href="assets/13-receiver-food-detail-1440.png">View food detail screen ↗</a>
+          </div>
+        </article>
+        <div class="mobile-section">
+          <div class="mobile-copy"><p class="eyebrow">Responsive by design</p><h3>A consistent experience beyond the desktop.</h3><p>Mobile navigation, touch-friendly controls, form validation and accessible feedback help users complete key workflows on smaller screens. The design retains FoodLoop's blue accent, clear status labels and readable hierarchy.</p><p class="small">Tap a screen to view its full capture.</p></div>
+          <div class="mobile-gallery">
+            <figure><a class="mobile-crop" href="assets/01-public-home-390.png"><img src="assets/01-public-home-390.png" loading="lazy" alt="Mobile home page"></a><figcaption>Welcome</figcaption></figure>
+            <figure><a class="mobile-crop" href="assets/04-donor-dashboard-390.png"><img src="assets/04-donor-dashboard-390.png" loading="lazy" alt="Mobile donor dashboard"></a><figcaption>Donor</figcaption></figure>
+            <figure><a class="mobile-crop" href="assets/16-receiver-collection-receipt-390.png"><img src="assets/16-receiver-collection-receipt-390.png" loading="lazy" alt="Mobile collection receipt"></a><figcaption>Handover</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="container section" id="engineering">
+      <div class="section-heading wide"><p class="eyebrow">Engineering decisions</p><h2>Designed around reliable transactions.</h2><p>FoodLoop goes beyond presenting listings. The backend enforces the rules that keep reservations, collection records and inventory consistent.</p></div>
+      <div class="lifecycle">
+        <h3>Food reservation lifecycle</h3>
+        <ol><li><strong>Publish</strong><span>Donor creates an eligible food listing.</span></li><li><strong>Reserve</strong><span>Receiver claims available portions.</span></li><li><strong>Verify</strong><span>Donor verifies the pickup code.</span></li><li><strong>Collect</strong><span>Collection and inventory update together.</span></li></ol>
+        <p>Cancellation and expiry release or transfer inventory according to the listing state. Completed collections are preserved.</p>
+      </div>
+      <div class="engineering-grid">
+        <article><h3>Concurrent reservations</h3><p>Transaction boundaries, database constraints and idempotency records prevent overbooking and duplicate mutations.</p></article>
+        <article><h3>Account and pickup security</h3><p>Argon2id passwords, opaque sessions, CSRF protection, expiring pickup credentials and role-based authorization protect sensitive workflows.</p></article>
+        <article><h3>Reliable background work</h3><p>Expiry scheduling, durable email jobs, event receipts and retry handling support notifications and account recovery.</p></article>
+        <article><h3>Controlled media access</h3><p>Listing images are processed to WebP, stripped of embedded metadata and served with ownership and eligibility checks.</p></article>
+      </div>
+      <div class="architecture">
+        <div><p class="eyebrow">System architecture</p><h3>Typed client. Explicit API. Transactional persistence.</h3><p>Production release configuration supports a same-origin frontend and API, separate migration credentials and database compatibility checks.</p></div>
+        <div class="architecture-diagram" aria-label="React frontend connects to Express REST API, which uses Prisma and MySQL or MariaDB; the backend also uses worker and media services.">
+          <div class="architecture-box"><strong>React + TypeScript</strong><span>Responsive frontend · Vite</span></div>
+          <span class="arrow" aria-hidden="true">↓ HTTPS / REST</span>
+          <div class="architecture-box api"><strong>Node.js + Express</strong><span>Auth · services · validation</span></div>
+          <div class="branch" aria-hidden="true">↓<span></span>↓</div>
+          <div class="architecture-pair"><div class="architecture-box"><strong>Prisma ORM</strong><span>MySQL / MariaDB</span></div><div class="architecture-box"><strong>Worker services</strong><span>Email · expiry · media storage</span></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="section verification" id="verification">
+      <div class="container">
+        <div class="section-heading wide"><p class="eyebrow">Quality & verification</p><h2>Evidence, not just a polished interface.</h2><p>Automated checks cover API contracts, database integrity, concurrent mutations, accessibility refinements and end-to-end user journeys.</p></div>
+        <div class="verification-grid">
+          <article class="test-card">
+            <div class="test-total"><strong>1,069</strong><span>Automated tests counted once across suites</span></div>
+            <table><caption class="sr-only">Test suite breakdown</caption><tbody><tr><th scope="row">Backend unit</th><td>262</td></tr><tr><th scope="row">Backend integration</th><td>407</td></tr><tr><th scope="row">Frontend</th><td>382</td></tr><tr><th scope="row">Chromium end-to-end</th><td>14</td></tr><tr><th scope="row">Demo isolation</th><td>4</td></tr></tbody></table>
+          </article>
+          <article class="test-card evidence-card"><h3>Release evidence</h3><ul class="check-list"><li>MySQL and MariaDB CI passed on release PR #70 and main commit 2bc8abc</li><li>Backend and frontend production builds passed</li><li>18 populated screens captured at desktop and mobile widths</li><li>Zero horizontal overflow at 1440px and 390px in that review</li><li>Keyboard navigation and dialog behavior tested</li></ul><p class="small">Main CI evidence: <a href="https://github.com/FATHIMA-SHAFEEKA/foodloop/actions/runs/51624358989" target="_blank" rel="noopener noreferrer">MySQL / full-stack</a> · <a href="https://github.com/FATHIMA-SHAFEEKA/foodloop/actions/runs/51624358920" target="_blank" rel="noopener noreferrer">MariaDB compatibility</a>.</p><p class="small">The total includes suites verified during development and release preparation; it is not a count of separate tests across each database engine.</p></article>
+        </div>
+        <figure class="receipt-card"><a href="assets/16-receiver-collection-receipt-1440.png"><img src="assets/16-receiver-collection-receipt-1440.png" loading="lazy" alt="Completed collection receipt from the populated demonstration environment"></a><figcaption>Verified collection receipt from the fictional local dataset. <a href="assets/16-receiver-collection-receipt-1440.png">Full image ↗</a></figcaption></figure>
+      </div>
+    </section>
+    <section class="container section reflection">
+      <div class="section-heading"><p class="eyebrow">Delivery status</p><h2>Built, tested and prepared for release.</h2></div>
+      <div><p>The premium UI, API, secure account workflows and database-backed donation lifecycle are implemented. Production builds and a versioned release archive have been prepared, and both compatibility workflows passed on the release pull request.</p><p>The screenshots use a separate local demonstration database with fictional accounts and illustrative food photography. They are not evidence of donations made by real users. Public application hosting and hosted acceptance testing have not been verified; this page is a portfolio case study, not the running app.</p><p>Key lessons: model inventory rules before UI interactions, protect ownership at the API boundary, test concurrent operations, and verify the same user journey at different screen widths.</p><p class="small">AI-assisted development workflow with iterative implementation, code review and automated verification.</p></div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><div><strong>FoodLoop</strong><p>Full-stack portfolio project · Fathima Shafeeka</p></div><div class="footer-actions"><a href="../index.html#work">← All projects</a><a href="#main">Back to top ↑</a></div></div></footer>
+</body>
+</html>
