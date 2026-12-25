@@ -29,3 +29,58 @@
  .skillaid-results div:nth-child(n+3){border-top:1px solid var(--line)}
 }
 @media(max-width:490px){.skillaid-results div{padding:14px 10px}.skillaid-results dt{font-size:.74rem}}
+
+/* Expanded case study: scoped components, inherited portfolio typography and palette. */
+.sa-showcase{background:var(--lime);padding:clamp(14px,3vw,34px);color:#20342a}
+.sa-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.27fr);align-items:start;gap:clamp(12px,2.3vw,28px)}
+.sa-hero-pair{align-items:end}
+.sa-shot{margin:0;min-width:0}
+.sa-picture{display:block;background:#fff;border:1px solid #182f3326;box-shadow:0 8px 22px #24362f12;overflow:hidden;line-height:0}
+.sa-picture:focus-visible{outline:3px solid var(--blue-deep);outline-offset:3px}
+.sa-picture img{display:block;width:100%;height:auto;object-fit:contain}
+.sa-phone .sa-picture{border:5px solid #24362f;border-radius:16px;background:#24362f;box-shadow:0 10px 24px #182f3322}
+.sa-shot figcaption{display:flex;flex-direction:column;gap:4px;padding:11px 0 0;font-size:.85rem;line-height:1.42}
+.sa-shot figcaption strong{font-family:var(--head);font-size:1rem;letter-spacing:-.018em}
+.sa-shot figcaption span{font-size:.76rem;color:var(--muted)}
+.sa-showcase .sa-shot figcaption span{color:#354b3c}
+.sa-note{font-size:.82rem!important;line-height:1.5!important;color:var(--muted);margin:18px 0 0}
+.sa-showcase .sa-note{color:#354b3c}
+.sa-jump{display:flex;flex-wrap:wrap;gap:8px 18px;margin:20px 0 0;padding:16px 0;border-bottom:1px solid var(--line)}
+.sa-jump a{font-size:.84rem;color:var(--blue-deep);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.sa-flow{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:28px 0 0;padding:0;border-block:1px solid var(--line)}
+.sa-flow li{display:flex;flex-direction:column;gap:10px;padding:19px 16px}
+.sa-flow li+li{border-left:1px solid var(--line)}
+.sa-flow strong{font-family:var(--head);color:var(--blue-deep);font-size:1.9rem;letter-spacing:-.05em}
+.sa-flow span{font-size:.9rem;font-weight:700;line-height:1.42}
+.sa-feature-head{display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);gap:20px;align-items:baseline;margin:35px 0 15px}
+.sa-feature-head h3,.sa-testing-grid h3{font-family:var(--head);font-size:1.44rem;letter-spacing:-.035em}
+.sa-feature-head p{font-size:.93rem}
+.sa-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:25px 0 0;align-items:start}
+.sa-admin-grid{grid-template-columns:minmax(0,1fr) minmax(0,.62fr);align-items:start;margin-top:0}
+.sa-schema{background:var(--soft);padding:clamp(13px,2.4vw,26px);margin:18px 0}
+.sa-schema-chain{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;margin-bottom:17px}
+.sa-entity{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-top:3px solid var(--blue);background:white;padding:13px;min-width:0;overflow-wrap:anywhere}
+.sa-entity strong{font-size:1rem;font-family:var(--head)}
+.sa-entity span{font-size:.78rem;line-height:1.4;color:var(--muted)}
+.sa-rel{font-weight:700;color:var(--blue-deep);white-space:nowrap;font-size:.8rem}
+.sa-schema-link{margin:0 0 15px!important;font-size:.84rem!important}
+.sa-schema-extra{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sa-responsive,.sa-testing-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:24px 0 0;border-block:1px solid var(--line)}
+.sa-responsive div,.sa-testing-grid article{display:flex;flex-direction:column;gap:7px;padding:16px}
+.sa-responsive div+div,.sa-testing-grid article+article{border-left:1px solid var(--line)}
+.sa-responsive strong{font-family:var(--head);color:var(--blue-deep);font-size:1.15rem}
+.sa-responsive span,.sa-testing-grid p{font-size:.84rem;line-height:1.5}
+@media(max-width:760px){
+ .sa-pair{grid-template-columns:minmax(0,1fr);gap:18px}
+ .sa-phone{width:min(100%,320px);margin-inline:auto}
+ .sa-grid,.sa-admin-grid{grid-template-columns:1fr;gap:24px}
+ .sa-flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sa-flow li:nth-child(3){border-left:0}
+ .sa-flow li:nth-child(n+3){border-top:1px solid var(--line)}
+ .sa-feature-head{grid-template-columns:1fr;gap:7px;margin-top:28px}
+ .sa-schema-chain{grid-template-columns:1fr;gap:7px;margin-bottom:22px}
+ .sa-rel{text-align:center}
+ .sa-schema-extra{grid-template-columns:1fr}
+ .sa-responsive,.sa-testing-grid{grid-template-columns:1fr}
+ .sa-responsive div+div,.sa-testing-grid article+article{border-left:0;border-top:1px solid var(--line)}
+}
