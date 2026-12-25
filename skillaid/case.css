@@ -1,0 +1,31 @@
+/* SkillAid case study only; the approved portfolio stylesheet is unchanged. */
+.skillaid-status{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin:0 0 20px}
+.skillaid-status .case-status{margin:0}
+.skillaid-status>span:last-child{font-size:.78rem;font-weight:700;color:var(--muted)}
+.skillaid-cover{padding:24px 24px 13px}
+.skillaid-cover img{display:block;width:min(100%,960px);height:auto;max-height:none;margin-inline:auto;filter:drop-shadow(0 12px 14px #0002)}
+.skillaid-login{background:var(--soft)}
+.skillaid-architecture{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:0;padding:0}
+.skillaid-architecture li{position:relative;display:flex;flex-direction:column;gap:7px;min-width:0;padding:18px 14px;background:var(--soft);border-top:3px solid var(--blue);min-height:108px}
+.skillaid-architecture strong{font-family:var(--head);font-size:1.14rem;line-height:1.16;letter-spacing:-.025em}
+.skillaid-architecture span{color:var(--muted);font-size:.82rem;line-height:1.4}
+.skillaid-architecture li:not(:last-child)::after{content:"→";position:absolute;right:-13px;top:42%;z-index:1;color:var(--blue);font-weight:700}
+.skillaid-schema{margin-top:28px}
+.skillaid-schema h3{font-size:1.38rem;margin-bottom:12px}
+.skillaid-schema p{margin-top:13px}
+.skillaid-results{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line);margin:0}
+.skillaid-results div{display:flex;flex-direction:column-reverse;gap:7px;padding:19px 15px;min-width:0}
+.skillaid-results div+div{border-left:1px solid var(--line)}
+.skillaid-results dt{font-size:.82rem;font-weight:700;color:var(--muted);line-height:1.4}
+.skillaid-results dd{margin:0;font-family:var(--head);font-size:clamp(2.2rem,4.2vw,4rem);line-height:.95;letter-spacing:-.07em;color:var(--blue-deep)}
+.skillaid-ci{margin-top:19px}
+@media(max-width:760px){
+ .skillaid-cover{padding:14px 10px 10px}
+ .skillaid-architecture{grid-template-columns:1fr;gap:14px}
+ .skillaid-architecture li{min-height:0;padding:14px 16px}
+ .skillaid-architecture li:not(:last-child)::after{content:"↓";right:auto;left:20px;top:auto;bottom:-15px;line-height:1}
+ .skillaid-results{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .skillaid-results div:nth-child(3){border-left:0}
+ .skillaid-results div:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media(max-width:490px){.skillaid-results div{padding:14px 10px}.skillaid-results dt{font-size:.74rem}}

@@ -2,8 +2,8 @@
 <html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="A location-aware volunteer coordination platform for reporting incidents, matching available skills and organizing responses."><meta name="theme-color" content="#f8f7f2">
-<title>SkillAid — Fathima Shafeeka</title><link rel="stylesheet" href="../styles.css">
+<meta name="description" content="SkillAid: a PHP and MySQL portfolio application for fictional community coordination, modernised with secure workflows and verified local testing."><meta name="theme-color" content="#f8f7f2">
+<title>SkillAid — Fathima Shafeeka</title><link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="case.css">
 </head>
 <body><a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header"><div class="shell header-inner">
@@ -11,10 +11,64 @@
   <nav aria-label="Main navigation"><a href="../index.html#work">Projects</a><a href="../index.html#experience">My journey</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></nav>
   <div class="header-actions"><a class="button button-small" href="../assets/Fathima-Shafeeka-Software-Engineer-CV.pdf" download>CV <span aria-hidden="true">↓</span></a></div>
 </div></header><main id="main" class="shell case-main"><a class="back-link" href="../index.html#work">← All selected work</a>
-<section class="case-hero"><p class="overline accent">Academic full-stack · BSc final project</p><h1>SkillAid<span class="punctuation">.</span></h1><h2>Coordinating people when response matters.</h2><p>SkillAid is a smart emergency volunteer network built as my BSc final project. It explores how incident information, volunteer skills, location and availability can be brought together to support response coordination.</p><span class="case-status">Developed academic project · Not publicly hosted</span><ul class="tags"><li>PHP</li><li>MySQL</li><li>Leaflet.js</li><li>Bootstrap</li></ul></section>
-<figure class="case-cover teal"><div class="flow-diagram" aria-label="Concept workflow: report an incident, match volunteers, coordinate response"><div class="flow-first"><span aria-hidden="true">＋</span><strong>Report an incident</strong><small>Location and response needs</small></div><span class="flow-connection" aria-hidden="true">↓</span><div class="flow-middle"><span aria-hidden="true">⌖</span><strong>Match volunteers</strong><small>Relevant skills and availability</small></div><span class="flow-connection" aria-hidden="true">↓</span><div class="flow-last"><span aria-hidden="true">✓</span><strong>Coordinate response</strong></div></div><figcaption>Illustration of the project's intended workflow · not an application screenshot</figcaption></figure>
-<dl class="case-facts"><div><dt>Project type</dt><dd>BSc final project</dd></div><div><dt>Responsibilities</dt><dd>Full-stack development</dd></div><div><dt>Stack</dt><dd>PHP, MySQL, Leaflet.js, Bootstrap</dd></div><div><dt>Delivery</dt><dd>Academic/local application</dd></div></dl>
-<section class="case-section case-challenge"><div><p class="overline accent">Problem</p><h2>The challenge<span class="punctuation">.</span></h2></div><p>Emergency response coordination needs a clear channel to report incidents, identify suitable volunteers and organize responses. Fragmented information can make it difficult to understand who is available and where assistance is needed.</p></section>
-<section class="case-section"><div class="case-section-heading"><h2>System approach<span class="punctuation">.</span></h2><p>The project brings reporting and volunteer coordination into one web application.</p></div><div class="case-points"><article><h3>Report</h3><p>Incident reporting records the information needed to coordinate response.</p></article><article><h3>Match</h3><p>Volunteer information, skills, availability and location inform suitability.</p></article><article><h3>Coordinate</h3><p>Role-specific workflows support volunteer and administrative coordination.</p></article></div></section><section class="case-section"><div class="case-section-heading"><h2>Engineering focus<span class="punctuation">.</span></h2><p>The academic application used PHP and MySQL for server-side application logic and structured records, Leaflet.js for location-aware map interactions and Bootstrap for the interface.</p></div><div class="case-points"><article><h3>Relational data</h3><p>Organize volunteer and incident information.</p></article><article><h3>Role workflows</h3><p>Separate the reporting, volunteer and administration responsibilities.</p></article><article><h3>Location awareness</h3><p>Use geographic context to support matching and coordination.</p></article></div></section>
-<section class="case-section evidence-section"><div class="case-section-heading"><p class="overline accent">Project evidence &amp; limitations</p><h2>What is verified<span class="punctuation">.</span></h2><p>Project scope and technologies are based on the earlier academic project description and CV. The full source, screenshots and academic documentation have not yet been reviewed for this version. The cover illustrates the intended workflow, not a captured application screen or evidence of a real deployment.</p></div><div class="next-steps"><h3>Next steps</h3><p>Review the supplied academic documentation and complete source audit, add authentic application captures and verification evidence, then prepare a dedicated repository and demonstration.</p></div></section>
+<section class="case-hero">
+  <p class="overline accent">Academic project modernisation · Full-stack engineering</p>
+  <h1>SkillAid<span class="punctuation">.</span></h1>
+  <h2>Connecting skills with community needs.</h2>
+  <p>A responsive PHP/MySQL platform for fictional community support scenarios. I modernised my original academic application into a role-based system that connects scenario reports, volunteer profiles, availability and administrative assignment workflows.</p>
+  <div class="skillaid-status"><span class="case-status">Developed &amp; locally verified · Not hosted</span><span>Portfolio prototype · Not an emergency service</span></div>
+  <ul class="tags"><li>PHP</li><li>MySQL</li><li>PDO</li><li>HTML &amp; CSS</li><li>JavaScript</li><li>Playwright</li><li>GitHub Actions</li></ul>
+</section>
+<figure class="case-cover teal skillaid-cover">
+  <img src="screenshots/volunteer-dashboard-1440.png" alt="Actual SkillAid volunteer workspace with total, pending and completed assignment counters and an empty assignment inbox" width="1440" height="1010" fetchpriority="high">
+  <figcaption>Volunteer workspace · verified local baseline, empty-state capture (not a hosted release)</figcaption>
+</figure>
+<dl class="case-facts"><div><dt>Project type</dt><dd>BSc final project modernisation</dd></div><div><dt>Focus</dt><dd>Full-stack development</dd></div><div><dt>Data model</dt><dd>8 relational tables</dd></div><div><dt>Local QA</dt><dd>63 checks passed</dd></div></dl>
+<section class="case-section case-challenge">
+  <div><p class="overline accent">Problem</p><h2>The challenge<span class="punctuation">.</span></h2></div>
+  <p>Fragmented information, uncertain volunteer availability and inconsistent assignment tracking make coordination difficult. I wanted to model a clear workflow that protects access, preserves data integrity and works on mobile devices.</p>
+</section>
+<section class="case-section" aria-labelledby="solution-title">
+  <div class="case-section-heading"><p class="overline accent">Solution</p><h2 id="solution-title">Three roles, one workflow<span class="punctuation">.</span></h2><p>The application centralises fictional scenario reporting and volunteer assignments in role-specific workspaces.</p></div>
+  <div class="case-points"><article><h3>Guest</h3><p>Submit fictional community support scenarios for administrative review.</p></article><article><h3>Volunteer</h3><p>Register, manage skills and availability, and accept, decline or complete assigned tasks.</p></article><article><h3>Administrator</h3><p>Review and filter records, allocate volunteers within capacity, and inspect activity history and analytics.</p></article></div>
+</section>
+<section class="case-section" aria-labelledby="journey-title">
+  <div class="case-section-heading"><p class="overline accent">Engineering journey</p><h2 id="journey-title">Modernise, not rewrite<span class="punctuation">.</span></h2><p>Retaining PHP and MySQL preserved continuity with the academic project. The focus shifted to stronger access controls, relational integrity and maintainable workflows.</p></div>
+  <div class="case-points"><article><h3>Protect access</h3><p>Password hashing, session regeneration, CSRF checks, ownership checks and role-based access protect account and assignment actions.</p></article><article><h3>Preserve consistency</h3><p>PDO prepared statements, normalized skill relationships, transactional updates, incident row locking and uniqueness constraints support reliable assignments.</p></article><article><h3>Prepare for delivery</h3><p>External database configuration, responsive custom CSS and JavaScript, and repeatable local and CI verification make the application easier to maintain.</p></article></div>
+</section>
+<section class="case-section" aria-labelledby="architecture-title">
+  <div class="case-section-heading"><p class="overline accent">Technical architecture</p><h2 id="architecture-title">From request to record<span class="punctuation">.</span></h2><p>A PHP request-handling architecture backed by a normalized MySQL relational model.</p></div>
+  <ol class="skillaid-architecture" aria-label="Application request flow">
+    <li><strong>Browser</strong><span>HTML, CSS, JavaScript</span></li>
+    <li><strong>PHP router</strong><span>Request routing</span></li>
+    <li><strong>Action handlers</strong><span>Workflow and access rules</span></li>
+    <li><strong>PDO</strong><span>Prepared queries</span></li>
+    <li><strong>MySQL</strong><span>Relational records</span></li>
+  </ol>
+  <div class="skillaid-schema">
+    <h3>Eight relational tables</h3>
+    <ul class="tags" aria-label="Data model entities"><li>Administrators</li><li>Reporters</li><li>Volunteers</li><li>Skills</li><li>Volunteer-skill links</li><li>Incidents</li><li>Task assignments</li><li>Audit records</li></ul>
+    <p>Incident row locking and uniqueness constraints support assignment integrity as records change.</p>
+  </div>
+</section>
+<section class="case-section" aria-labelledby="design-title">
+  <div class="case-section-heading"><p class="overline accent">Interface &amp; design decisions</p><h2 id="design-title">Clear, role-specific experiences<span class="punctuation">.</span></h2><p>SkillAid uses a restrained teal, ivory and midnight palette with an editorial landing page, split-image authentication, responsive workspaces and mobile navigation. Search, pagination, confirmation dialogs, loading feedback and empty states help users understand what is happening.</p></div>
+  <figure class="case-cover skillaid-cover skillaid-login">
+    <img src="screenshots/login-1440.png" alt="Actual SkillAid sign-in page with a split-image layout, workspace selector, identifier and password fields" width="1440" height="1116" loading="lazy">
+    <figcaption>Sign-in interface · verified local baseline capture</figcaption>
+  </figure>
+</section>
+<section class="case-section evidence-section" aria-labelledby="verification-title">
+  <div class="case-section-heading"><p class="overline accent">Engineering verification · 25 December 2026</p><h2 id="verification-title">63 local checks passed<span class="punctuation">.</span></h2><p>The handover documents the following combined local verification results. These are test counts, not user adoption or production impact metrics.</p></div>
+  <dl class="skillaid-results"><div><dt>HTTP integration checks</dt><dd>28</dd></div><div><dt>Public viewport checks</dt><dd>4</dd></div><div><dt>Authenticated page / viewport checks</dt><dd>25</dd></div><div><dt>Pagination boundary cases</dt><dd>6</dd></div></dl>
+  <p class="skillaid-ci"><strong>Additional checks:</strong> PHP syntax and smoke checks passed; GitHub syntax CI passed on the initial release commit.</p>
+</section>
+<section class="case-section" aria-labelledby="tradeoffs-title">
+  <div class="case-section-heading"><p class="overline accent">Engineering challenges &amp; trade-offs</p><h2 id="tradeoffs-title">Decisions with a purpose<span class="punctuation">.</span></h2></div>
+  <div class="case-points"><article><h3>Normalized skills</h3><p>Relational skill links replace comma-separated values to support structured profile management.</p></article><article><h3>Assignment capacity</h3><p>Transactions and incident row locking help prevent conflicting allocations from exceeding available capacity.</p></article><article><h3>Growing records</h3><p>Filtering and pagination keep record lists manageable without changing the core PHP/MySQL stack.</p></article></div>
+</section>
+<section class="case-section" aria-labelledby="limits-title">
+  <div class="case-section-heading"><p class="overline accent">Scope &amp; limitations</p><h2 id="limits-title">What this project demonstrates<span class="punctuation">.</span></h2><p>SkillAid is a portfolio prototype for fictional scenarios. Its coordinate interface is an offline grid, not live routing; volunteer matching uses district ordering, not an automated skills engine. Production hosting, independent security review and real-world emergency validation have not been established.</p></div>
+  <div class="next-steps"><h3>Source &amp; availability</h3><p><!-- SKILLAID_SOURCE_STATUS_START -->The source repository is not yet publicly available.<!-- SKILLAID_SOURCE_STATUS_END --> The screenshots document the locally verified application, not a publicly hosted release.</p></div>
+</section>
 <div class="case-bottom"><a class="button secondary" href="../index.html#work">← All projects</a><a class="next-project" href="../careconnect/index.html"><span>Next project</span><strong>CareConnect <span aria-hidden="true">↗</span></strong></a></div></main><footer class="footer"><div class="shell footer-inner"><a class="brand" href="../index.html"><span class="brand-mark">fs<span>.</span></span><span>Fathima Shafeeka</span></a><span>Software engineering · Sri Lanka</span><a href="#main">Back to top <span aria-hidden="true">↑</span></a></div></footer></body></html>
