@@ -147,3 +147,73 @@ h1,h2,h3,.proof-grid strong,.test-total strong{font-family:"Space Grotesk",syste
 footer{background:#233edb}
 .footer-actions{display:flex;flex-wrap:wrap;gap:12px 20px}
 @media(max-width:720px){.hero h1{font-size:clamp(3.2rem,11vw,4.9rem)}.hero-visual{padding:18px 22px 20px 10px}.phone-frame{right:2px;bottom:18px}.proof-grid{padding-block:10px}.footer-inner{flex-direction:column;gap:10px}}
+
+/* Prominent live demo and repository actions */
+.case-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.case-action-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 49px;
+    padding: 12px 18px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font-size: .88rem;
+    font-weight: 750;
+    line-height: 1.3;
+    text-decoration: none;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.case-action-button:hover {
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+.case-action-button.demo-button {
+    background: var(--blue);
+    color: #fff;
+    border-color: var(--blue);
+}
+
+.case-action-button.demo-button:hover {
+    background: var(--blue-deep);
+}
+
+.case-action-button.source-button {
+    background: var(--ink);
+    color: #fff;
+    border-color: var(--ink);
+}
+
+.case-action-button.source-button:hover {
+    background: #31415c;
+}
+
+.case-hero-actions .text-link {
+    margin-top: 0;
+}
+
+.footer-actions .footer-demo-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 13px;
+    background: var(--lime);
+    color: var(--ink);
+    font-weight: 750;
+}
+
+@media(max-width:520px) {
+    .case-action-button {
+        width: 100%;
+    }
+}

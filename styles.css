@@ -105,3 +105,114 @@ p{color:var(--muted)}
 .section-heading h1{font-size:clamp(3.5rem,7.3vw,7rem);line-height:.98;letter-spacing:-.075em}
 .feature-visual:focus-visible,.work-visual:focus-visible,.contact-links a:focus-visible{outline:3px solid #fff;outline-offset:-5px}
 .contact-links a:focus-visible{outline-color:var(--lime)}
+
+/* Clear, high-contrast project action buttons */
+.feature-actions .button,
+.project-actions .button,
+.directory-actions .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 46px;
+    padding: 10px 15px;
+    font-size: .81rem;
+    font-weight: 700;
+    line-height: 1.35;
+    text-align: center;
+    transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+
+.feature-actions .feature-demo {
+    background: var(--lime);
+    color: var(--ink);
+    border-color: var(--lime);
+}
+
+.feature-actions .feature-case {
+    background: transparent;
+    color: #fff;
+    border-color: #fff;
+}
+
+.feature-actions .feature-code {
+    background: #fff;
+    color: var(--ink);
+    border-color: #fff;
+}
+
+.feature-actions .button:hover,
+.project-actions .button:hover,
+.directory-actions .button:hover {
+    transform: translateY(-2px);
+}
+
+.feature-actions .feature-demo:hover {
+    background: #fff;
+    border-color: #fff;
+}
+
+.feature-actions .feature-case:hover {
+    background: #fff;
+    color: var(--ink);
+}
+
+.feature-actions .feature-code:hover {
+    background: var(--lime);
+    border-color: var(--lime);
+}
+
+.project-actions,
+.directory-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.project-actions .project-live {
+    background: var(--blue);
+    color: #fff;
+    border-color: var(--blue);
+}
+
+.project-actions .project-case {
+    background: transparent;
+    color: var(--ink);
+    border-color: var(--ink);
+}
+
+.project-actions .project-source,
+.directory-actions .directory-code {
+    background: var(--ink);
+    color: #fff;
+    border-color: var(--ink);
+}
+
+.project-actions .button:hover,
+.directory-actions .button:hover {
+    background: var(--lime);
+    color: var(--ink);
+    border-color: var(--lime);
+}
+
+.directory-actions .secondary {
+    background: transparent;
+    color: #fff;
+    border-color: #fff;
+}
+
+.directory-actions .secondary:hover {
+    background: #fff;
+    color: var(--ink);
+}
+
+@media(max-width:560px) {
+    .feature-actions .button,
+    .project-actions .button,
+    .directory-actions .button {
+        flex: 1 1 100%;
+        width: 100%;
+    }
+}

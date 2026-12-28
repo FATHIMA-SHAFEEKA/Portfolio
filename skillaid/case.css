@@ -84,3 +84,46 @@
  .sa-responsive,.sa-testing-grid{grid-template-columns:1fr}
  .sa-responsive div+div,.sa-testing-grid article+article{border-left:0;border-top:1px solid var(--line)}
 }
+
+/* Visible hosted demo and public source actions */
+.case-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin: 4px 0 25px;
+}
+
+.case-actions .button {
+    min-height: 49px;
+    padding: 12px 18px;
+    font-size: .86rem;
+}
+
+.case-actions .case-live {
+    background: var(--blue);
+    color: #fff;
+    border-color: var(--blue);
+}
+
+.case-actions .case-live:hover {
+    background: var(--ink);
+    border-color: var(--ink);
+}
+
+.case-actions .case-source {
+    background: var(--ink);
+    color: #fff;
+    border-color: var(--ink);
+}
+
+.case-actions .case-source:hover {
+    background: var(--blue);
+    border-color: var(--blue);
+}
+
+@media(max-width:520px) {
+    .case-actions .button {
+        width: 100%;
+    }
+}
